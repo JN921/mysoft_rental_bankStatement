@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv
+venv/
+app/uploads/
+.DS_Store
+*.pdf
+中间数据核对_*.xlsx
+银行流水导入模板-*.xlsx
+银行流水转换结果_*.xlsx

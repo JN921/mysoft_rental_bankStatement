@@ -1,0 +1,7 @@
+__pycache__
+*.pyc
+.git
+uploads
+*.pdf
+*.xlsx
+.DS_Store

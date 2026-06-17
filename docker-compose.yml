@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  bank-statement-converter:
+    build: .
+    container_name: bank-converter
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
